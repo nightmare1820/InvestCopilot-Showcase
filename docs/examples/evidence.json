@@ -1,0 +1,34 @@
+{
+  "mode": "demo",
+  "symbol": "演练公司",
+  "as_of": "2020-05-14",
+  "evidence": [
+    {
+      "topic": "investigations",
+      "group": "regulator",
+      "grade": "A",
+      "origin": "同一演练材料",
+      "author": "虚构机构",
+      "date": "2020-05-14",
+      "url": "https://example.org/demo/disclosure",
+      "locator": "演练段落",
+      "claim": "示例说明披露存在重大差异",
+      "original": true,
+      "finding": "严重",
+      "confirmed": true
+    },
+    {
+      "topic": "investigations",
+      "group": "media",
+      "grade": "D",
+      "origin": "同一演练材料",
+      "author": "虚构机构",
+      "date": "2020-05-14",
+      "url": "https://example.org/demo/disclosure",
+      "locator": "演练段落",
+      "claim": "示例说明披露存在重大差异",
+      "original": false,
+      "finding": "严重"
+    }
+  ]
+}

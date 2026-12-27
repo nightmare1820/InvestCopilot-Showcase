@@ -1,0 +1,61 @@
+{
+  "enabled": false,
+  "cadence": {
+    "announcements": "每周",
+    "limits": "每月",
+    "financial": "每季",
+    "exposure": "每半年",
+    "review": "每年"
+  },
+  "keywords": {
+    "紧急": [
+      "涉嫌财务造假",
+      "行政处罚决定",
+      "无法表示意见",
+      "否定意见",
+      "债务违约",
+      "退市风险",
+      "non-reliance",
+      "item 4.02",
+      "bankruptcy",
+      "disclaimer of opinion",
+      "adverse opinion"
+    ],
+    "重要": [
+      "审计师辞任",
+      "核數師辭任",
+      "变更会计师",
+      "业绩预警",
+      "盈利警告",
+      "立案",
+      "内控重大缺陷",
+      "财务重述",
+      "restatement",
+      "material weakness",
+      "change in auditor",
+      "profit warning",
+      "item 4.01"
+    ],
+    "关注": [
+      "监管问询",
+      "基金经理变更",
+      "暂停申购",
+      "持股变动",
+      "股权质押",
+      "13d",
+      "13g"
+    ],
+    "一般": [
+      "年度报告",
+      "年度報告",
+      "年报",
+      "季度报告",
+      "中期报告",
+      "10-k",
+      "10-q",
+      "20-f",
+      "6-k",
+      "8-k"
+    ]
+  }
+}

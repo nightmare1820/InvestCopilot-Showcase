@@ -1,0 +1,129 @@
+{
+  "mode": "demo",
+  "as_of": "2026-12-27",
+  "base_currency": "CNY",
+  "amount_source": "虚构组合，仅用于演示，不是默认持仓或目标股债比例",
+  "aliases": {
+    "SAMPLE": "演练甲",
+    "SAMPLE.HK": "演练甲"
+  },
+  "holdings": [
+    {
+      "symbol": "BROAD",
+      "asset_type": "etf",
+      "currency": "CNY",
+      "sleeve": "core",
+      "market_value": 5000,
+      "theme": false,
+      "leveraged_inverse": false
+    },
+    {
+      "symbol": "DEBT",
+      "asset_type": "fund",
+      "currency": "CNY",
+      "sleeve": "flexible",
+      "market_value": 4400,
+      "theme": false,
+      "leveraged_inverse": false
+    },
+    {
+      "symbol": "GLOBAL",
+      "asset_type": "etf",
+      "currency": "USD",
+      "sleeve": "flexible",
+      "market_value": 300,
+      "theme": false,
+      "leveraged_inverse": false
+    },
+    {
+      "symbol": "SAMPLE",
+      "asset_type": "stock",
+      "currency": "USD",
+      "sleeve": "flexible",
+      "market_value": 300
+    }
+  ],
+  "assets": {
+    "BROAD": {
+      "exposure": {
+        "source": "https://example.org/holdings",
+        "as_of": "2026-09-30",
+        "classes": {
+          "equity": 100
+        },
+        "issuers": {
+          "SAMPLE.HK": 10,
+          "乙公司": 5
+        },
+        "industries": {
+          "科技": 35,
+          "消费": 40
+        },
+        "regions": {
+          "中国": 50,
+          "美国": 50
+        },
+        "us_tech": 25,
+        "foreign": 50,
+        "available": "2026-10-31"
+      }
+    },
+    "GLOBAL": {
+      "exposure": {
+        "source": "https://example.org/global",
+        "as_of": "2026-09-30",
+        "classes": {
+          "equity": 100
+        },
+        "issuers": {
+          "SAMPLE": 20
+        },
+        "industries": {
+          "科技": 40
+        },
+        "regions": {
+          "美国": 100
+        },
+        "us_tech": 40,
+        "foreign": 100,
+        "available": "2026-10-31"
+      }
+    },
+    "DEBT": {
+      "exposure": {
+        "source": "https://example.org/bonds",
+        "as_of": "2026-09-30",
+        "classes": {
+          "bond": 100
+        },
+        "regions": {
+          "中国": 100
+        },
+        "us_tech": 0,
+        "foreign": 0,
+        "available": "2026-10-31"
+      }
+    },
+    "SAMPLE": {
+      "exposure": {
+        "source": "https://example.org/company",
+        "as_of": "2026-09-30",
+        "industries": {
+          "科技": 100
+        },
+        "regions": {
+          "美国": 100
+        },
+        "us_tech": 100,
+        "foreign": 100,
+        "available": "2026-10-31"
+      }
+    }
+  },
+  "targets": {
+    "BROAD": 50,
+    "DEBT": 44,
+    "GLOBAL": 1,
+    "SAMPLE": 5
+  }
+}

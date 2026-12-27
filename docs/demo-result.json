@@ -1,0 +1,204 @@
+{
+  "total": 500,
+  "post_total": 500,
+  "limits": {
+    "single_stock_pct": 5,
+    "stocks_total_pct": 10,
+    "theme_fund_pct": 10,
+    "issuer_alert_pct": 10,
+    "industry_alert_pct": 30,
+    "region_alert_pct": 60,
+    "crisis_loss_pct": 40,
+    "allow_borrowing": false,
+    "allow_leveraged_inverse": false
+  },
+  "assumptions": {
+    "scenarios": {
+      "严重危机": {
+        "equity": -60,
+        "direct": -80,
+        "bond": -5
+      },
+      "全球股票下跌": {
+        "equity": -30,
+        "direct": -30,
+        "bond": 0
+      },
+      "股债同时下跌": {
+        "equity": -35,
+        "direct": -45,
+        "bond": -12
+      },
+      "利率上升": {
+        "equity": -15,
+        "direct": -15,
+        "bond": -6
+      },
+      "债券信用事件": {
+        "equity": 0,
+        "direct": 0,
+        "bond": -15
+      }
+    },
+    "specific": {
+      "美国科技股下跌": {
+        "axis": "us_tech",
+        "shock": -45
+      },
+      "中国需求放缓": {
+        "axis": "regions",
+        "key": "中国",
+        "shock": -30
+      },
+      "人民币升值压力": {
+        "axis": "foreign",
+        "shock": -10
+      },
+      "已披露占比最高的公司暴跌": {
+        "axis": "issuers",
+        "shock": -50
+      },
+      "已披露占比最高的公司退市归零": {
+        "axis": "issuers",
+        "shock": -100
+      }
+    }
+  },
+  "current": {
+    "groups": {
+      "issuers": {
+        "甲公司": 10.4,
+        "乙公司": 3.6,
+        "丙公司": 1.6
+      },
+      "industries": {
+        "科技": 36.0,
+        "消费": 18.0,
+        "医药": 8.0
+      },
+      "regions": {
+        "中国": 81.0
+      },
+      "classes": {
+        "equity": 81.0,
+        "cash": 5.0,
+        "bond": 14.0
+      },
+      "currencies": {
+        "CNY": 100.0
+      },
+      "sleeves": {
+        "core": 60.0,
+        "flexible": 40.0
+      }
+    },
+    "unknown": {
+      "industries": 38.0,
+      "regions": 19.0,
+      "classes": 0,
+      "issuers": 65.4,
+      "us_tech": 0,
+      "foreign": 0
+    },
+    "overlap": [
+      {
+        "funds": [
+          "宽基甲",
+          "混合乙"
+        ],
+        "companies": [
+          "甲公司"
+        ],
+        "overlap_pct": 8.0
+      }
+    ],
+    "us_tech": 0.0,
+    "foreign": 0.0,
+    "alerts": [
+      "甲公司 已知占比 10.40%，达到集中度预警线。",
+      "科技 已知占比 36.00%，达到集中度预警线。",
+      "中国 已知占比 81.00%，达到集中度预警线。"
+    ],
+    "missing": [],
+    "holdings": [
+      {
+        "symbol": "宽基甲",
+        "asset_type": "fund",
+        "sleeve": "core",
+        "weight_pct": 60.0,
+        "market_value": 300
+      },
+      {
+        "symbol": "混合乙",
+        "asset_type": "fund",
+        "sleeve": "flexible",
+        "weight_pct": 40.0,
+        "market_value": 200
+      }
+    ],
+    "stress": {
+      "严重危机": {
+        "change_pct": -49.300000000000004,
+        "cny": -246.50000000000003,
+        "unknown_pct": 0
+      },
+      "全球股票下跌": {
+        "change_pct": -24.3,
+        "cny": -121.5,
+        "unknown_pct": 0
+      },
+      "股债同时下跌": {
+        "change_pct": -30.03,
+        "cny": -150.15,
+        "unknown_pct": 0
+      },
+      "利率上升": {
+        "change_pct": -12.99,
+        "cny": -64.95,
+        "unknown_pct": 0
+      },
+      "债券信用事件": {
+        "change_pct": -2.1,
+        "cny": -10.5,
+        "unknown_pct": 0
+      },
+      "美国科技股下跌": {
+        "change_pct": -0.0,
+        "cny": -0.0,
+        "unknown_pct": 0,
+        "focus": null
+      },
+      "中国需求放缓": {
+        "change_pct": -24.3,
+        "cny": -121.5,
+        "unknown_pct": 19.0,
+        "focus": "中国"
+      },
+      "人民币升值压力": {
+        "change_pct": -0.0,
+        "cny": -0.0,
+        "unknown_pct": 0,
+        "focus": null
+      },
+      "已披露占比最高的公司暴跌": {
+        "change_pct": -5.2,
+        "cny": -26.0,
+        "unknown_pct": 65.4,
+        "focus": "甲公司"
+      },
+      "已披露占比最高的公司退市归零": {
+        "change_pct": -10.4,
+        "cny": -52.0,
+        "unknown_pct": 65.4,
+        "focus": "甲公司"
+      }
+    },
+    "violations": [
+      "严重危机假设损失超过示例观察线"
+    ]
+  },
+  "kind": "risk",
+  "mode": "demo",
+  "as_of": "2025-12-31",
+  "schema": 3
+}

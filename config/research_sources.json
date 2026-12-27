@@ -1,0 +1,22 @@
+{
+  "grades": {
+    "A": "可追溯原始证据",
+    "B": "有方法和数据的独立研究",
+    "C": "管理层或分析师解释",
+    "D": "转述",
+    "E": "未验证线索"
+  },
+  "groups": [
+    "regulator",
+    "filing",
+    "auditor",
+    "bank",
+    "credit",
+    "insurance",
+    "manager",
+    "independent",
+    "short",
+    "issuer",
+    "media"
+  ]
+}

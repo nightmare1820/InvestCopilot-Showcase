@@ -1,0 +1,52 @@
+{
+  "scenarios": {
+    "严重危机": {
+      "equity": -60,
+      "direct": -80,
+      "bond": -5
+    },
+    "全球股票下跌": {
+      "equity": -30,
+      "direct": -30,
+      "bond": 0
+    },
+    "股债同时下跌": {
+      "equity": -35,
+      "direct": -45,
+      "bond": -12
+    },
+    "利率上升": {
+      "equity": -15,
+      "direct": -15,
+      "bond": -6
+    },
+    "债券信用事件": {
+      "equity": 0,
+      "direct": 0,
+      "bond": -15
+    }
+  },
+  "specific": {
+    "美国科技股下跌": {
+      "axis": "us_tech",
+      "shock": -45
+    },
+    "中国需求放缓": {
+      "axis": "regions",
+      "key": "中国",
+      "shock": -30
+    },
+    "人民币升值压力": {
+      "axis": "foreign",
+      "shock": -10
+    },
+    "已披露占比最高的公司暴跌": {
+      "axis": "issuers",
+      "shock": -50
+    },
+    "已披露占比最高的公司退市归零": {
+      "axis": "issuers",
+      "shock": -100
+    }
+  }
+}

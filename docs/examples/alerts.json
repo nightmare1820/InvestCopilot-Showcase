@@ -1,0 +1,19 @@
+{
+  "mode": "demo",
+  "as_of": "2026-12-27",
+  "since": "2026-12-01",
+  "events": [
+    {
+      "symbol": "SAMPLE",
+      "date": "2026-12-14",
+      "title": "演练公司审计师辞任公告",
+      "url": "https://example.org/sample"
+    },
+    {
+      "symbol": "BROAD",
+      "date": "2026-12-16",
+      "title": "演练基金经理变更",
+      "url": "https://example.org/broad"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "mode": "demo",
+  "as_of": "2025-12-31",
+  "base_currency": "CNY",
+  "amount_source": "虚构人民币市值，用于演示两只基金共同持股",
+  "holdings": [
+    {
+      "symbol": "宽基甲",
+      "asset_type": "fund",
+      "currency": "CNY",
+      "sleeve": "core",
+      "market_value": 300,
+      "theme": false,
+      "leveraged_inverse": false
+    },
+    {
+      "symbol": "混合乙",
+      "asset_type": "fund",
+      "currency": "CNY",
+      "sleeve": "flexible",
+      "market_value": 200,
+      "theme": false,
+      "leveraged_inverse": false
+    }
+  ],
+  "assets": {
+    "宽基甲": {
+      "exposure": {
+        "source": "https://example.org/demo/a",
+        "as_of": "2025-09-30",
+        "available": "2025-10-25",
+        "classes": {
+          "equity": 95,
+          "cash": 5
+        },
+        "issuers": {
+          "甲公司": 12,
+          "乙公司": 6
+        },
+        "industries": {
+          "科技": 40,
+          "消费": 30
+        },
+        "regions": {
+          "中国": 95
+        },
+        "us_tech": 0,
+        "foreign": 0
+      }
+    },
+    "混合乙": {
+      "exposure": {
+        "source": "https://example.org/demo/b",
+        "as_of": "2025-09-30",
+        "available": "2025-10-28",
+        "classes": {
+          "equity": 60,
+          "bond": 35,
+          "cash": 5
+        },
+        "issuers": {
+          "甲公司": 8,
+          "丙公司": 4
+        },
+        "industries": {
+          "科技": 30,
+          "医药": 20
+        },
+        "regions": {
+          "中国": 60
+        },
+        "us_tech": 0,
+        "foreign": 0
+      }
+    }
+  }
+}

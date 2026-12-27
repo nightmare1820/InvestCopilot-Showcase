@@ -1,0 +1,82 @@
+{
+  "mode": "demo",
+  "as_of": "2026-12-27",
+  "pack": {
+    "type": "stock",
+    "mode": "demo",
+    "code": "SAMPLE",
+    "market": "US",
+    "date": "2026-12-27",
+    "data": {
+      "profile": {
+        "industry": {
+          "value": "Manufacturing"
+        }
+      },
+      "financials": {
+        "revenue": {
+          "unit": "CNY",
+          "source": "演练",
+          "value": [
+            {
+              "period": "annual",
+              "as_of": "2025-12-31",
+              "value": 100
+            },
+            {
+              "period": "annual",
+              "as_of": "2024-12-31",
+              "value": 95
+            }
+          ]
+        },
+        "accounts_receivable": {
+          "unit": "CNY",
+          "source": "演练",
+          "value": [
+            {
+              "period": "annual",
+              "as_of": "2025-12-31",
+              "value": 45
+            },
+            {
+              "period": "annual",
+              "as_of": "2024-12-31",
+              "value": 10
+            }
+          ]
+        }
+      }
+    }
+  },
+  "symbol": "SAMPLE",
+  "sector": "制造",
+  "evidence": [
+    {
+      "topic": "channel",
+      "group": "independent",
+      "grade": "B",
+      "author": "演练调查",
+      "date": "2026-12-10",
+      "url": "https://example.org/survey",
+      "locator": "表一",
+      "claim": "库存与销量背离",
+      "original": true,
+      "finding": "严重",
+      "alternative": "备货",
+      "next": "核实退货及回款"
+    },
+    {
+      "topic": "channel",
+      "group": "bank",
+      "grade": "B",
+      "author": "演练银行",
+      "date": "2026-12-11",
+      "url": "https://example.org/bank",
+      "locator": "第二页",
+      "claim": "渠道数据符合预期",
+      "original": true,
+      "finding": "正常"
+    }
+  ]
+}

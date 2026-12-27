@@ -1,0 +1,23 @@
+{
+  "mode": "demo",
+  "symbol": "DEBT",
+  "as_of": "2026-12-27",
+  "yield_change_bp": 100,
+  "fields": {
+    "duration": {
+      "value": 2,
+      "date": "2026-09-30",
+      "url": "https://example.org/bond"
+    },
+    "stock_pct": {
+      "value": 0,
+      "date": "2026-09-30",
+      "url": "https://example.org/bond"
+    },
+    "leverage_pct": {
+      "value": 108,
+      "date": "2026-09-30",
+      "url": "https://example.org/bond"
+    }
+  }
+}

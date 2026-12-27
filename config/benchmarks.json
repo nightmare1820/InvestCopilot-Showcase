@@ -1,0 +1,10 @@
+{
+  "currency": "CNY",
+  "flow_timing": "end_of_day",
+  "series": {
+    "passive": "同股债比例被动基金组合",
+    "global": "全球股票指数"
+  },
+  "annual_periods": 252,
+  "risk_free_pct": 0
+}

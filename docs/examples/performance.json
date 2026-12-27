@@ -1,0 +1,85 @@
+{
+  "mode": "demo",
+  "as_of": "2026-12-27",
+  "currency": "CNY",
+  "source": "虚构金额与虚构人民币累计指数，仅用于验证",
+  "complete": true,
+  "trades_complete": true,
+  "since_inception": true,
+  "benchmarks": {
+    "passive": {
+      "currency": "CNY",
+      "total_return": true,
+      "source": "演练同风险对照"
+    },
+    "global": {
+      "currency": "CNY",
+      "total_return": true,
+      "source": "演练全球指数"
+    }
+  },
+  "snapshots": [
+    {
+      "date": "2025-12-27",
+      "value": 10000,
+      "positions": {
+        "演练基金": 10000
+      },
+      "passive": 100,
+      "global": 100
+    },
+    {
+      "date": "2026-06-30",
+      "value": 11000,
+      "passive": 95,
+      "global": 80
+    },
+    {
+      "date": "2026-12-27",
+      "value": 13200,
+      "positions": {
+        "演练基金": 13100
+      },
+      "passive": 105,
+      "global": 103
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2026-06-30",
+      "id": "d",
+      "kind": "deposit",
+      "amount": 2000
+    },
+    {
+      "date": "2026-07-01",
+      "id": "a",
+      "kind": "transfer_out",
+      "amount": 2000,
+      "pair": "group1",
+      "account": "bank"
+    },
+    {
+      "date": "2026-07-01",
+      "id": "b",
+      "kind": "transfer_in",
+      "amount": 2000,
+      "pair": "group1",
+      "account": "fund"
+    },
+    {
+      "date": "2026-07-02",
+      "id": "c",
+      "kind": "buy",
+      "amount": 2000,
+      "symbol": "演练基金"
+    },
+    {
+      "date": "2026-12-01",
+      "id": "e",
+      "kind": "dividend",
+      "amount": 100,
+      "symbol": "演练基金"
+    }
+  ]
+}

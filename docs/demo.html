@@ -1,0 +1,45 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InvestCopilot · 基金组合风险</title><style>
+
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f1;color:#163633;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1024px,93%);margin:34px auto 56px}
+header{background:#103c38;color:#fff;padding:30px 32px;border-radius:18px}
+nav, .pair{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+nav b{letter-spacing:.7px;color:#b0edd7}nav span{font-size:14px}
+h1{font-size:clamp(26px,4vw,38px);margin:22px 0 4px;line-height:1.3}
+header p{color:#d5e8e4;margin:10px 0 0}p{margin:8px 0}
+h2{font-size:20px;margin:0 0 12px}h3{font-size:17px;margin:0 0 10px}
+article{margin:16px 0;background:white;border:1px solid #dce5df;padding:21px 26px;border-radius:15px;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid article{margin:0}.pair strong{font-size:28px;color:#0b6958}
+small,footer{color:#526662;font-size:14px}.note{background:#fff5dc;border-color:#edd9ab;color:#63471e}
+.bar{height:8px;background:#ecf0ec;border-radius:8px;overflow:hidden;margin:5px 0 13px}
+.bar i{display:block;background:#178875;height:100%}
+summary{cursor:pointer;font-weight:bold}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:10px 6px;text-align:right;border-bottom:1px solid #e7ece8}
+th:first-child,td:first-child{text-align:left}
+th{color:#40675c}td:nth-child(3){font-weight:bold;color:#a64b29}
+details{margin-top:12px}.scroll{overflow-x:auto}footer{margin-top:22px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}article,header{padding:18px}table{min-width:470px}main{margin-top:14px}}
+
+</style></head><body><main>
+<header><nav><b>InvestCopilot</b><span>虚构演练　·　2025-12-31</span></nav>
+<h1>持有不同基金，风险分散了吗？</h1>
+<p>先看共同持股，再看投入金额加权后的公司占比。压力测试不预测收益，也无法确定最大亏损。</p></header>
+<article><div class="pair"><h2>组合市值</h2><strong>¥500.00</strong></div><div class="pair"><span>宽基甲</span><b>60.00%</b></div><div class="bar"><i style="width:60.000%"></i></div><div class="pair"><span>混合乙</span><b>40.00%</b></div><div class="bar"><i style="width:40.000%"></i></div></article><div class="grid"><article><h2>共同持股</h2><div class="pair">宽基甲 × 混合乙<strong>8.00%</strong></div><p>甲公司</p><small>逐家公司取两只基金已披露权重的较小值再加总。只比较披露样本。</small></article><article><h2>这些钱投向了哪些公司？</h2><div class="pair"><span>甲公司</span><b>10.40%</b></div><div class="bar"><i style="width:10.400%"></i></div><div class="pair"><span>乙公司</span><b>3.60%</b></div><div class="bar"><i style="width:3.600%"></i></div><div class="pair"><span>丙公司</span><b>1.60%</b></div><div class="bar"><i style="width:1.600%"></i></div><small>占整个组合的比例。未穿透至具体公司的部分为 65.40%。</small></article></div><article><h2>分布与披露范围</h2><details><summary>资产类别　未覆盖 0.00%</summary><div class="pair"><span>基金持有股票</span><b>81.00%</b></div><div class="bar"><i style="width:81.000%"></i></div><div class="pair"><span>债券</span><b>14.00%</b></div><div class="bar"><i style="width:14.000%"></i></div><div class="pair"><span>基金内现金</span><b>5.00%</b></div><div class="bar"><i style="width:5.000%"></i></div></details><details><summary>行业　未覆盖 38.00%</summary><div class="pair"><span>科技</span><b>36.00%</b></div><div class="bar"><i style="width:36.000%"></i></div><div class="pair"><span>消费</span><b>18.00%</b></div><div class="bar"><i style="width:18.000%"></i></div><div class="pair"><span>医药</span><b>8.00%</b></div><div class="bar"><i style="width:8.000%"></i></div></details><details><summary>地区　未覆盖 19.00%</summary><div class="pair"><span>中国</span><b>81.00%</b></div><div class="bar"><i style="width:81.000%"></i></div></details></article><article class="note"><h2>先核对这些限制</h2><p>· 严重危机假设损失超过示例观察线</p><p>· 甲公司 已知占比 10.40%，达到集中度预警线。</p><p>· 科技 已知占比 36.00%，达到集中度预警线。</p><p>· 中国 已知占比 81.00%，达到集中度预警线。</p><p>观察线仅作演练。未触发提醒也可能存在集中风险。</p></article><article><h2>如果市场发生变化</h2><p>各情景独立，不叠加。表中只计算已覆盖部分。未覆盖资产仍可能发生损失。</p><div class="scroll"><table><thead><tr><th>假设</th><th>组合变化</th><th>人民币变动</th><th>未覆盖</th></tr></thead><tbody><tr><td>严重危机</td><td>-49.30%</td><td>-246.50</td><td>0.00%</td></tr><tr><td>全球股票下跌</td><td>-24.30%</td><td>-121.50</td><td>0.00%</td></tr><tr><td>股债同时下跌</td><td>-30.03%</td><td>-150.15</td><td>0.00%</td></tr><tr><td>利率上升</td><td>-12.99%</td><td>-64.95</td><td>0.00%</td></tr><tr><td>债券信用事件</td><td>-2.10%</td><td>-10.50</td><td>0.00%</td></tr><tr><td>美国科技股下跌</td><td>+0.00%</td><td>+0.00</td><td>0.00%</td></tr><tr><td>中国需求放缓</td><td>-24.30%</td><td>-121.50</td><td>19.00%</td></tr><tr><td>人民币升值压力</td><td>+0.00%</td><td>+0.00</td><td>0.00%</td></tr><tr><td>已披露占比最高的公司暴跌</td><td>-5.20%</td><td>-26.00</td><td>65.40%</td></tr><tr><td>已披露占比最高的公司退市归零</td><td>-10.40%</td><td>-52.00</td><td>65.40%</td></tr></tbody></table></div></article>
+<article><details><summary>查看情景参数</summary>
+<p>严重危机　基金持有股票 -60%、直接持股 -80%、债券 -5%，现金不变</p>
+<p>全球股票下跌　基金持有股票 -30%、直接持股 -30%、债券 +0%，现金不变</p>
+<p>股债同时下跌　基金持有股票 -35%、直接持股 -45%、债券 -12%，现金不变</p>
+<p>利率上升　基金持有股票 -15%、直接持股 -15%、债券 -6%，现金不变</p>
+<p>债券信用事件　基金持有股票 +0%、直接持股 +0%、债券 -15%，现金不变</p>
+<p>美国科技股下跌　-45%</p>
+<p>中国需求放缓　-30%</p>
+<p>人民币升值压力　-10%</p>
+<p>已披露占比最高的公司暴跌　-50%</p>
+<p>已披露占比最高的公司退市归零　-100%</p>
+</details></article><footer>离线展示 · 输入未经独立验证。以上为 AI 生成的研究参考，不构成投资建议。</footer></main></body></html>

@@ -1,0 +1,9 @@
+{
+  "base_currency": "CNY",
+  "structure": {
+    "core_funds_pct": 50,
+    "flexible_pct": 50
+  },
+  "principal_loss_boundary_pct": 30,
+  "limits": "config/risk_limits.json"
+}
